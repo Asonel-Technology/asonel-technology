@@ -10,22 +10,22 @@
 export const images = {
   logo: {
     src: "/images/logo/ASONEL Logo.png",
-    alt: "Asnol Technology",
+    alt: "Asonel Technology",
     width: 160,
     height: 40,
   },
   hero: {
     src: "/images/hero/hero-team.jpg",
-    alt: "Asnol Technology collaborators working on a software project",
+    alt: "Asonel Technology collaborators working on a software project",
   },
   about: {
     src: "",
-    alt: "People in conversation about a project at Asnol Technology",
+    alt: "People in conversation about a project at Asonel Technology",
     video: import.meta.env.VITE_CLOUDINARY_ABOUT_VIDEO_URL || "",
   },
   team: {
     src: "/images/team/team-main.jpg",
-    alt: "The Asnol Technology team working together",
+    alt: "The Asonel Technology team working together",
   },
   aboutVideo: {
     src: import.meta.env.VITE_CLOUDINARY_ABOUT_VIDEO_URL || "",

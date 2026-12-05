@@ -63,7 +63,7 @@ export default function Navbar() {
         <Container className="flex h-16 items-center justify-between gap-4">
           <Link
             to="/"
-            aria-label="Asnol Technology, home"
+            aria-label="Asonel Technology, home"
             className="shrink-0 rounded-md"
           >
             <Logo />

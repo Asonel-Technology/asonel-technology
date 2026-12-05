@@ -35,10 +35,10 @@ export default function ServicesSection() {
           </p>
         </Rise>
 
-        {/* Cards grid — 2 columns */}
-        <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        {/* Cards grid — 3 columns */}
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, index) => (
-            <Rise as="li" key={service.slug} delay={index % 2} className="min-w-0">
+            <Rise as="li" key={service.slug} delay={index % 3} className="min-w-0">
               <ServiceCard service={service} index={index} />
             </Rise>
           ))}

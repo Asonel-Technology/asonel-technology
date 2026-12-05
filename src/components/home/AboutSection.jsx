@@ -186,11 +186,12 @@ export default function AboutSection() {
             </div>
 
             {/* Second image */}
-            <div className="overflow-hidden rounded-2xl">
+            <div className="overflow-hidden rounded-2xl w-3/4 mx-auto">
               <img
-                src={aboutImages[5]}
-                alt="Asnol Technology team in discussion"
-                className="aspect-[16/7] w-full object-cover"
+                src="/images/about/collaborating.png"
+                alt="Asonel Technology team collaborating"
+                className="w-full object-cover object-center rounded-2xl transition-transform duration-500 ease-out hover:scale-105"
+                style={{ aspectRatio: "3/4" }}
                 loading="lazy"
               />
             </div>

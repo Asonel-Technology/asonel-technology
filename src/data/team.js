@@ -16,7 +16,7 @@ export const teamMembers = [
     name: "Assumpta Uwamariya",
     role: "CEO and co-founder",
     bio: "",
-    image: "/images/team/assumpta-uwamariya.jpg",
+    image: "/images/team/assumpta-uwamariya.png",
     imagePosition: "center 24%",
     imageScale: 1.2,
   },
